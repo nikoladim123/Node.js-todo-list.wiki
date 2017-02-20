@@ -1,4 +1,4 @@
-## Welcome to the nikoladim123 wik
+<!DOCTYPE html>
 <html>
 <body>
 <p>asd</p>
